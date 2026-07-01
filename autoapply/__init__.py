@@ -1,0 +1,2 @@
+"""Auto Apply App Jobs."""
+

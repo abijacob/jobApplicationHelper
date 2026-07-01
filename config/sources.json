@@ -1,0 +1,54 @@
+{
+  "newgrad": {
+    "base_url": "https://jobright.ai/minisites-jobs/newgrad/{country}/{category}?embed=true",
+    "country": "us",
+    "buckets": {
+      "software": [
+        "swe",
+        "ml_ai"
+      ],
+      "product": [
+        "product_management",
+        "project_manager",
+        "business_analyst"
+      ]
+    }
+  },
+  "linkedin": {
+    "base_url": "https://www.linkedin.com/jobs/search/",
+    "location": "United States",
+    "buckets": {
+      "software": [
+        "entry level software engineer",
+        "frontend engineer",
+        "AI engineer",
+        "software engineer new grad"
+      ],
+      "product": [
+        "associate product manager",
+        "product analyst",
+        "project manager",
+        "business analyst"
+      ]
+    }
+  },
+  "indeed": {
+    "base_url": "https://www.indeed.com/jobs",
+    "location": "United States",
+    "buckets": {
+      "software": [
+        "entry level software engineer",
+        "frontend engineer",
+        "AI engineer",
+        "software engineer new grad"
+      ],
+      "product": [
+        "associate product manager",
+        "product analyst",
+        "project manager",
+        "business analyst"
+      ]
+    }
+  }
+}
+
