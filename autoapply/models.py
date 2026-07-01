@@ -36,3 +36,11 @@ class SearchLink:
     url: str
     note: str
 
+
+@dataclass(frozen=True)
+class RankedJob:
+    job: JobPosting
+    score: int
+    reasons: list[str]
+    warnings: list[str]
+
